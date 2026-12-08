@@ -54,6 +54,9 @@ end
 function vl
   vim -c "call feedkeys(\";l\")" # open git log
 end
+function vL
+  vim -c "call feedkeys(\";L\")" # open git log
+end
 
 function vdict
   vim -c "call JmDictLookup('$argv')"
